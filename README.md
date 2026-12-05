@@ -1,6 +1,6 @@
-## Hola, soy Mario Salgado Orellana 👋
+## Hola, soy Mario Salgado 👋
 
-Estudiante de último año de **Ingeniería Civil Informática** en la [Universidad de Concepción](https://www.udec.cl), con los minors en **Data Science** e **Inteligencia Artificial**. Busco **práctica profesional** en ciencia de datos e IA, idealmente con continuidad en mi memoria de título, y también estoy abierto a desarrollo de software.
+Estudiante de último año de **Ingeniería Civil Informática** en la [Universidad de Concepción](https://www.udec.cl), con los minors en **Data Science** e **Inteligencia Artificial**.
 
 * 🧠 Me interesan el machine learning, el deep learning y la ciencia de datos
 * 🚀 Estoy desarrollando mi startup, [MINETRIA](https://github.com/MarioCSalgado/minetria), en el programa Despega 2026 de GearBox UdeC
