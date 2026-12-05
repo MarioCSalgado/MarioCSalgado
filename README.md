@@ -3,13 +3,13 @@
 Estudiante de último año de **Ingeniería Civil Informática** en la [Universidad de Concepción](https://www.udec.cl), con los minors en **Data Science** e **Inteligencia Artificial**.
 
 * 🧠 Me interesan el machine learning, el deep learning y la ciencia de datos
-* 🚀 Estoy desarrollando mi startup, [MINETRIA](https://github.com/MarioCSalgado/minetria), en el programa Despega 2026 de GearBox UdeC
+* 🚀 Me interesa el emprendimiento: hice los cursos de Despega de la UdeC, donde nos enseñaron y acompañaron a desarrollar una idea hasta convertirla en una posible startup
 * 💻 Trabajo como desarrollador freelance part-time, en un proyecto por hitos hasta marzo de 2027
 * 🔬 He trabajado en deep learning generativo, procesamiento de lenguaje natural y LLMs, análisis de datos, búsqueda por similitud en documentos técnicos y robótica en simuladores
 
 ### 📂 Proyectos destacados
 
-* **[MINETRIA](https://github.com/MarioCSalgado/minetria)**: estima con machine learning el peso vacío real de los camiones mineros, para que la pesa no cuente como mineral el acero soldado en las tolvas. *Startup en desarrollo.*
+* **[MINETRIA](https://github.com/MarioCSalgado/minetria)**: prototipo de machine learning que estima el peso vacío real de los camiones mineros, para que la pesa no cuente como mineral el acero soldado en las tolvas. *Idea en etapa temprana, surgida en Despega.*
 * **[SART](https://github.com/MarioCSalgado/Proyecto-Informatico-SART)**: pronóstico semanal de consultas respiratorias y alertas tempranas para los 33 centros de urgencia del Gran Concepción. *En equipo.*
 * **[Procesamiento de lenguaje natural: opinión en YouTube](https://github.com/MarioCSalgado/Proyecto-PLN)**: 1.433 comentarios sobre las protestas en Francia. Comparé un léxico, pysentimiento y LLMs, y probé si la opinión cambió tras los disturbios. *En desarrollo.*
 * **[Degradación de suelo con IA generativa](https://github.com/MarioCSalgado/Proyecto-Generative-Deep-Learning)**: VAE convolucional que detecta daño en plantaciones con imágenes Sentinel-2 (AUROC de 0,83), validado con los incendios de 2023 en el Biobío.
